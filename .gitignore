@@ -1,0 +1,13 @@
+# Generated certificates — run ./generate_certs.sh to create these locally.
+# Never commit private keys or self-signed test credentials.
+certs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Output images produced by sign.py
+example/output.png

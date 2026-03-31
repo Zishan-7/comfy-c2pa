@@ -1,0 +1,2 @@
+Pillow>=10.0.0
+c2pa-python>=0.30.0
